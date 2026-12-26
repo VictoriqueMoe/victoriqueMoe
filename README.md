@@ -253,13 +253,6 @@ Creator and maintainer of WaifuVault, a social platform for the whole When They 
 </p>
 
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/victoriqueMoe/victoriqueMoe/output/github-contribution-grid-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/victoriqueMoe/victoriqueMoe/output/github-contribution-grid-snake.svg">
-  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/victoriqueMoe/victoriqueMoe/output/github-contribution-grid-snake.svg">
-</picture>
-
-
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:ff69b4,50:ff1493,100:c71585&height=100&section=footer" width="100%"/>
 
 </div>
